@@ -1,2 +1,2 @@
-# Welcome to the Real-real-One wiki!
+# Sample page
  - test
